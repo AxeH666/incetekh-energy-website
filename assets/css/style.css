@@ -1,0 +1,476 @@
+/* ===============================
+   RESET & BASE
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #1E293B;
+    background: #F5FAF8;
+    line-height: 1.6;
+  }
+  
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  /* ===============================
+     TYPOGRAPHY
+  ================================ */
+  h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+    color: #0B4F6C;
+  }
+  
+  h1 { font-size: 3rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.25rem; }
+  
+  p { max-width: 720px; }
+  
+  /* ===============================
+     LAYOUT
+  ================================ */
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 4rem 1.5rem;
+  }
+  
+  .section-header {
+    margin-bottom: 3rem;
+    max-width: 700px;
+  }
+  
+  section {
+    margin-bottom: 0;
+  }
+  
+  section + section {
+    margin-top: 0;
+  }
+  
+  /* ===============================
+     BUTTONS
+  ================================ */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 1.6rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-primary {
+    background: #0B4F6C;
+    color: #FFFFFF;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+  
+  .btn-primary:hover {
+    background: #093E55;
+  }
+  
+  .btn-outline {
+    border: 2px solid #0B4F6C;
+    color: #0B4F6C;
+    background: #FFFFFF;
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-outline:hover {
+    background: #EAF4FA;
+  }
+  
+  .btn-light {
+    background: #FFFFFF;
+    color: #0B4F6C;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+  
+  .btn-outline-light {
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    background: transparent;
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+  
+  /* WhatsApp Button Styles */
+  .hero-link,
+  .cta-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    line-height: 1;
+    background: #25D366;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+  
+  .hero-link:hover,
+  .cta-link:hover {
+    background: #20BA5A;
+  }
+  
+  /* ===============================
+     NAVBAR
+  ================================ */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #0B4F6C;
+  }
+  
+  .navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+  }
+  
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    margin-left: 1.5rem;
+  }
+  
+  .logo-image {
+    height: 170px;
+    width: auto;
+    object-fit: contain;
+  }
+  
+  .nav-links-wrapper {
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-right: 1.5rem;
+  }
+  
+  .nav-cta {
+    margin-left: 2rem;
+  }
+  
+  /* ===============================
+     HERO
+  ================================ */
+  .hero {
+    background: #FFFFFF;
+    padding: 5rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.4;
+    animation: heroSlideshow 15s infinite;
+  }
+  
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  @keyframes heroSlideshow {
+    0%, 33.33% {
+      background-image: url('../floating/solar-1.jpeg');
+      opacity: 0.4;
+    }
+    33.34%, 66.66% {
+      background-image: url('../floating/solar-2.jpeg');
+      opacity: 0.4;
+    }
+    66.67%, 100% {
+      background-image: url('../floating/solar-3.jpeg');
+      opacity: 0.4;
+    }
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .hero-grid {
+    display: block;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 1.5rem;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .hero-content h1 {
+    margin-bottom: 1.2rem;
+    position: relative;
+    color: #0B4F6C;
+    text-shadow: 0 2px 8px rgba(255, 255, 255, 0.9), 0 1px 3px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
+  }
+  
+  .hero-subtitle {
+    margin-bottom: 1.5rem;
+    color: #1E293B;
+    text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8), 0 1px 2px rgba(0, 0, 0, 0.1);
+    font-weight: 500;
+  }
+  
+  .hero-points {
+    margin-bottom: 2rem;
+  }
+  
+  .hero-points li {
+    margin-bottom: 0.5rem;
+    color: #1E293B;
+    text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8), 0 1px 2px rgba(0, 0, 0, 0.1);
+    font-weight: 500;
+  }
+  
+  .hero-ctas {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  
+  .hero-secondary-ctas {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  
+  /* ===============================
+     TRUST / STATS
+  ================================ */
+  .trust {
+    background: #EAF4FA;
+  }
+  
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+  }
+  
+  .stat-card {
+    background: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+  }
+  
+  .stat-card h3 {
+    color: #6BBF59;
+    font-size: 1.8rem;
+  }
+  
+  /* ===============================
+     WHY US
+  ================================ */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+  }
+  
+  .why-card {
+    background: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+  }
+  
+  /* ===============================
+     SERVICES
+  ================================ */
+  .services {
+    background: #FFFFFF;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+  }
+  
+  .service-card {
+    background: #F5FAF8;
+    padding: 2rem;
+    border-radius: 8px;
+  }
+  
+  /* ===============================
+     BRANDS
+  ================================ */
+  .brands {
+    background: #EAF4FA;
+    text-align: center;
+  }
+  
+  .brands-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+  
+  .brand-pill {
+    background: #FFFFFF;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 600;
+  }
+  
+  /* ===============================
+     CTA
+  ================================ */
+  .cta {
+    background: #0B4F6C;
+    color: white;
+    padding: 4.5rem 0;
+  }
+  
+  .cta-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  
+  .cta-content h2 {
+    margin-bottom: 1rem;
+  }
+  
+  .cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  
+  .cta-secondary {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  .cta-link {
+    color: #FFFFFF;
+    text-decoration: underline;
+  }
+  
+  /* ===============================
+     FOOTER
+  ================================ */
+  .site-footer {
+    background: #0A3D52;
+    color: white;
+  }
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+  }
+  
+  .footer-column h3,
+  .footer-column h4 {
+    color: #5BA8C4;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-column p {
+    color: white;
+    line-height: 1.8;
+  }
+  
+  .footer-column a {
+    color: white;
+    text-decoration: underline;
+  }
+  
+  .footer-column a:hover {
+    color: #5BA8C4;
+  }
+  
+  .footer-back-to-top {
+    display: inline-block;
+    margin-top: 1rem;
+    color: white;
+    text-decoration: underline;
+  }
+  
+  .footer-back-to-top:hover {
+    color: #5BA8C4;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding: 1rem;
+    background: #083041;
+  }
+  
+  /* ===============================
+     RESPONSIVE
+  ================================ */
+  @media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+  
+    .hero-grid,
+    .cta-inner {
+      grid-template-columns: 1fr;
+    }
+  
+    .nav-links {
+      display: none;
+    }
+  }
+  /* Incetekh Energy Solutions - Stylesheet */
+
